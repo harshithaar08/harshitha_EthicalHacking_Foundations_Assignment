@@ -1,0 +1,7 @@
+Scanning 127.0.0.1...
+Port 21: CLOSED
+Port 22: CLOSED
+Port 80: CLOSED
+Port 443: CLOSED
+Port 3306: OPEN
+Total Open Ports: 1
